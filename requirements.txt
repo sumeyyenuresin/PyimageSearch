@@ -1,0 +1,8 @@
+opencv-contrib-python
+numpy
+imutils
+matplotlib
+scikit-learn
+face_recognition
+easyocr
+pytesseract
