@@ -9,6 +9,7 @@ komut satırı argümanlarından başlayıp doküman tarayıcı, optik form okuy
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+[![syntax check](https://github.com/sumeyyenuresin/PyimageSearch/actions/workflows/syntax.yml/badge.svg)](https://github.com/sumeyyenuresin/PyimageSearch/actions/workflows/syntax.yml)
 
 ## 📚 İçerik
 
